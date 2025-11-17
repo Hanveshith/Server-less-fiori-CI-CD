@@ -1,0 +1,33 @@
+{
+  "generationParameters": {
+    "generationDate": "Mon Nov 17 2025 07:22:27 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://77b1d51atrial-dev-orderitems-srv.cfapps.us10-001.hana.ondemand.com/mainService",
+    "appName": "orderitems",
+    "appTitle": "Serverless Order Items",
+    "appDescription": "An SAP Serverless Fiori application.",
+    "appNamespace": "serverless.fiori",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.142.0",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.5",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "orderHeader"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "to_orderitems"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
